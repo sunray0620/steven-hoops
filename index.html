@@ -424,6 +424,27 @@
       gap: 12px;
     }
 
+    .hero-ig {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 4px 0 16px;
+      padding: 8px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--text);
+      font-weight: 600;
+      font-size: .92rem;
+      transition: border-color .2s, background .2s, transform .12s;
+    }
+
+    .hero-ig:hover {
+      border-color: var(--accent);
+      background: var(--surface-2);
+      transform: translateY(-1px);
+    }
+
     .btn {
       display: inline-flex;
       align-items: center;
@@ -766,6 +787,22 @@
       <div>
         <p class="eyebrow">Class of 2028</p>
         <h1>Steven <span class="accent">Sun</span></h1>
+        <a class="hero-ig" href="https://instagram.com/stevenhansun" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="flex:none">
+            <defs>
+              <linearGradient id="ig-hero" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0" stop-color="#feda75" />
+                <stop offset=".3" stop-color="#fa7e1e" />
+                <stop offset=".55" stop-color="#d62976" />
+                <stop offset=".8" stop-color="#962fbf" />
+                <stop offset="1" stop-color="#4f5bd5" />
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#ig-hero)" />
+            <circle cx="12" cy="12" r="4.2" fill="none" stroke="#fff" stroke-width="1.8" />
+            <circle cx="17.3" cy="6.7" r="1.2" fill="#fff" />
+          </svg>
+          @stevenhansun</a>
         <p class="role" style="margin-bottom:14px">6'2" · Point / Combo Guard</p>
         <div class="tags">
           <span class="tag">Elite Shooter</span>
@@ -800,10 +837,9 @@
           <a class="btn btn-ghost" href="#contact">Contact</a>
         </div>
       </div>
-      <!-- REPLACE: 头像照片。把图片放进 sbb 文件夹，取消下面 img 注释并改 src -->
+      <!-- REPLACE: 头像照片，换成你的文件名即可 -->
       <div class="hero-photo">
         <img src="steven.jpg" alt="Steven Sun" />
-        <span>Your photo here<br />(4:5 portrait)</span>
       </div>
     </div>
   </section>
@@ -989,9 +1025,7 @@
       <p class="eyebrow">Highlight Film</p>
       <h2>Watch me play</h2>
       <div class="card film-cta">
-        <p class="lead" style="margin:0 auto 22px">Full highlight tape on YouTube, with more clips and recognitions
-          posted
-          on Instagram — updated throughout the season.</p>
+        <p class="lead" style="margin:0 auto 22px">Full highlight tape on YouTube — updated throughout the season.</p>
         <div class="cta-row" style="justify-content:center">
           <a class="btn btn-primary" href="https://youtu.be/WEgPXgbJdX0" target="_blank" rel="noopener">
             <span class="yt-badge">
@@ -1002,22 +1036,6 @@
               </svg>
             </span>
             Watch highlights on YouTube</a>
-          <a class="btn btn-ghost" href="https://instagram.com/stevenhansun" target="_blank" rel="noopener">
-            <svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true">
-              <defs>
-                <linearGradient id="ig-grad" x1="0" y1="1" x2="1" y2="0">
-                  <stop offset="0" stop-color="#feda75" />
-                  <stop offset=".3" stop-color="#fa7e1e" />
-                  <stop offset=".55" stop-color="#d62976" />
-                  <stop offset=".8" stop-color="#962fbf" />
-                  <stop offset="1" stop-color="#4f5bd5" />
-                </linearGradient>
-              </defs>
-              <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#ig-grad)" />
-              <circle cx="12" cy="12" r="4.2" fill="none" stroke="#fff" stroke-width="1.8" />
-              <circle cx="17.3" cy="6.7" r="1.2" fill="#fff" />
-            </svg>
-            View on Instagram · @stevenhansun</a>
         </div>
       </div>
       <!--
