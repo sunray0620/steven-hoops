@@ -267,6 +267,15 @@
     }
 
     /* ---------- AP results ---------- */
+    .ap-sub {
+      margin: 20px 0 0;
+      font-size: .78rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
     .ap-grid {
       display: grid;
       gap: 12px;
@@ -555,6 +564,21 @@
       color: var(--muted);
       font-weight: 700;
       margin-left: 3px;
+    }
+
+    /* Academics 专属高亮：橙色大数字 + 橙边 + 淡橙底，突出学术优势 */
+    .stat-hi .card {
+      border-color: var(--accent);
+      background: linear-gradient(160deg, rgba(255, 106, 43, .16), var(--surface));
+    }
+
+    .stat-hi .card:hover {
+      background: linear-gradient(160deg, rgba(255, 106, 43, .24), var(--surface-2));
+    }
+
+    .stat-hi .num {
+      color: var(--accent);
+      font-size: clamp(2rem, 8vw, 3rem);
     }
 
     /* ---------- Film ---------- */
@@ -863,6 +887,7 @@
         <a href="#experience">Experience</a>
         <a href="#awards">Awards</a>
         <a href="#film">Film</a>
+        <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -936,7 +961,8 @@
     <div class="wrap">
       <p class="eyebrow">In the classroom</p>
       <h2>Academics</h2>
-      <div class="grid cols-4">
+      <p class="lead" style="margin:-8px 0 20px">Elite in the classroom, not just on the court.</p>
+      <div class="grid cols-4 stat-hi">
         <div class="card stat">
           <div class="num">4.0</div>
           <div class="label">GPA (Unweighted)</div>
@@ -950,23 +976,32 @@
           <div class="label">AP Classes (by Junior)</div>
         </div>
         <div class="card stat">
-          <div class="num">STEM</div>
-          <div class="label">Intended Major</div>
+          <div class="num">Calc BC</div>
+          <div class="label">Most rigorous math</div>
         </div>
       </div>
 
       <h3>AP exam scores</h3>
+      <p class="ap-sub">Completed — perfect 5 on all</p>
       <div class="ap-grid">
-        <div class="ap-item"><span class="c">AP Pre-Calculus</span><span class="s">5</span></div>
+        <div class="ap-item"><span class="c">AP Precalculus</span><span class="s">5</span></div>
+        <div class="ap-item"><span class="c">AP Calculus AB</span><span class="s">5</span></div>
         <div class="ap-item"><span class="c">AP Physics 1</span><span class="s">5</span></div>
-        <div class="ap-item"><span class="c">AP Calculus</span><span class="s">5</span></div>
         <div class="ap-item"><span class="c">AP Physics 2</span><span class="s">5</span></div>
         <div class="ap-item"><span class="c">AP World History</span><span class="s">5</span></div>
-        <!-- REPLACE: 之后新增的 AP 课程/成绩，把下面这张换成真实课程 + 分数 -->
-        <div class="ap-item pending"><span class="c">More AP courses</span><span class="s">SOON</span></div>
+      </div>
+      <p class="ap-sub">In progress — junior year (2026-27)</p>
+      <!-- REPLACE: 修完后把 — 换成分数，并可把 pending 去掉 -->
+      <div class="ap-grid">
+        <div class="ap-item pending"><span class="c">AP Calculus BC</span><span class="s">—</span></div>
+        <div class="ap-item pending"><span class="c">AP Physics C</span><span class="s">—</span></div>
+        <div class="ap-item pending"><span class="c">AP Microeconomics</span><span class="s">—</span></div>
+        <div class="ap-item pending"><span class="c">AP English Language</span><span class="s">—</span></div>
+        <div class="ap-item pending"><span class="c">AP U.S. History</span><span class="s">—</span></div>
       </div>
       <div class="note-bar">
-        <span><b>Perfect 5</b> on every completed AP exam</span>
+        <span><b>College Board National Recognition Program</b> — School Recognition Award recipient</span>
+        <span><b>Intended major:</b> STEM</span>
       </div>
     </div>
   </section>
@@ -1187,6 +1222,20 @@
             </span>
             Watch full game</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <div class="wrap">
+      <p class="eyebrow">About</p>
+      <h2>About me</h2>
+      <div class="card" style="padding:24px 26px">
+        <p class="lead" style="margin:0; max-width:820px">I enjoy learning, especially mathematics and physics, because
+          I like understanding how things work and solving challenging problems. Balancing a rigorous STEM curriculum
+          with EYBL basketball has taught me discipline, resilience, and the value of embracing challenges. I am
+          motivated by environments that push me to think, compete, and continually improve.</p>
       </div>
     </div>
   </section>
