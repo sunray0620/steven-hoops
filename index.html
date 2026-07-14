@@ -567,10 +567,106 @@
       margin-left: 3px;
     }
 
-    /* ---------- Film CTA ---------- */
+    /* ---------- Film ---------- */
     .film-cta {
       text-align: center;
       padding: 44px 20px;
+    }
+
+    /* 主打集锦：突出、带强调色，区别于下面的全场卡片 */
+    .film-feature {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px 24px;
+      background: linear-gradient(135deg, rgba(255, 106, 43, .12), var(--surface));
+      border: 1px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      margin-bottom: 40px;
+    }
+
+    .film-feature .film-tag {
+      display: inline-block;
+      font-size: .74rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .film-feature h3 {
+      margin: 8px 0 6px;
+      font-size: 1.35rem;
+    }
+
+    .film-feature p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+
+    .btn-lg {
+      padding: 15px 26px;
+      font-size: 1.02rem;
+      flex: none;
+    }
+
+    /* 全场比赛卡片网格：自动铺排，加/减场次都自适应 */
+    .games-title {
+      margin: 0 0 6px;
+    }
+
+    .games-grid {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: 1fr;
+      margin-top: 16px;
+    }
+
+    @media (min-width: 620px) {
+      .games-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .game-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .game-card .kicker {
+      font-size: .74rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .game-card h3 {
+      margin: 6px 0 6px;
+      font-size: 1.1rem;
+    }
+
+    .game-card .tagline {
+      color: var(--muted);
+      font-size: .9rem;
+      margin: 0 0 10px;
+    }
+
+    /* 每场一两句话的介绍 */
+    .game-note {
+      color: var(--text);
+      font-size: .92rem;
+      line-height: 1.5;
+      margin: 0 0 16px;
+    }
+
+    /* 按钮固定在卡片底部，卡片等高更整齐 */
+    .game-card .btn {
+      margin-top: auto;
+      align-self: flex-start;
     }
 
     /* ---------- Table ---------- */
@@ -1019,15 +1115,43 @@
     </div>
   </section>
 
-  <!-- ============ HIGHLIGHT FILM ============ -->
+  <!-- ============ FILM ============ -->
   <section id="film">
     <div class="wrap">
-      <p class="eyebrow">Highlight Film</p>
+      <p class="eyebrow">Film</p>
       <h2>Watch me play</h2>
-      <div class="card film-cta">
-        <p class="lead" style="margin:0 auto 22px">Full highlight tape on YouTube — updated throughout the season.</p>
-        <div class="cta-row" style="justify-content:center">
-          <a class="btn btn-primary" href="https://youtu.be/WEgPXgbJdX0" target="_blank" rel="noopener">
+
+      <!-- 主打：4 分钟集锦（最突出，教练从这里开始看） -->
+      <div class="film-feature">
+        <div>
+          <span class="film-tag">★ Start here · 4-min highlight</span>
+          <h3>Highlight reel</h3>
+          <p>A quick look at scoring, shooting, and playmaking — the best place to start.</p>
+        </div>
+        <a class="btn btn-primary btn-lg" href="https://youtu.be/WEgPXgbJdX0" target="_blank" rel="noopener">
+          <span class="yt-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#FF0000"
+                d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z" />
+              <path fill="#fff" d="M9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
+            </svg>
+          </span>
+          Watch 4-min highlight</a>
+      </div>
+
+      <!-- 深入：整场比赛（每场一张卡，跳转 YouTube） -->
+      <h3 class="games-title">Full games</h3>
+      <p class="lead">Complete, unedited games for a deeper look — decision-making, defense, and motor from start to finish.</p>
+      <div class="games-grid">
+        <!-- 一场 = 一张卡。加/删场次直接复制或删掉整个 <div class="card game-card">…</div>。 -->
+        <!-- REPLACE: 第 1 场 —— 对阵 / 日期 / 结果 / Steven 数据 / YouTube 链接 -->
+        <div class="card game-card">
+          <div class="kicker">Full Game · Date TBD</div>
+          <h3>Eastside Catholic vs Opponent</h3>
+          <p class="tagline">Result · Steven: — PTS · — AST · — 3PM</p>
+          <!-- REPLACE: 一两句话介绍这场 -->
+          <p class="game-note">Knocked down 10 threes and set the school single-game 3-point record.</p>
+          <a class="btn btn-primary" href="https://youtu.be/GAME1_ID" target="_blank" rel="noopener">
             <span class="yt-badge">
               <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
                 <path fill="#FF0000"
@@ -1035,17 +1159,44 @@
                 <path fill="#fff" d="M9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
               </svg>
             </span>
-            Watch highlights on YouTube</a>
+            Watch full game</a>
+        </div>
+        <!-- REPLACE: 第 2 场 -->
+        <div class="card game-card">
+          <div class="kicker">Full Game · Date TBD</div>
+          <h3>Eastside Catholic vs Opponent</h3>
+          <p class="tagline">Result · Steven: — PTS · — AST · — 3PM</p>
+          <!-- REPLACE: 一两句话介绍这场 -->
+          <p class="game-note">Carried the team down the stretch — scored or assisted on most of the fourth-quarter
+            points.</p>
+          <a class="btn btn-primary" href="https://youtu.be/GAME2_ID" target="_blank" rel="noopener">
+            <span class="yt-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#FF0000"
+                  d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z" />
+                <path fill="#fff" d="M9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
+              </svg>
+            </span>
+            Watch full game</a>
+        </div>
+        <!-- REPLACE: 第 3 场 -->
+        <div class="card game-card">
+          <div class="kicker">Full Game · Date TBD</div>
+          <h3>Eastside Catholic vs Opponent</h3>
+          <p class="tagline">Result · Steven: — PTS · — AST · — 3PM</p>
+          <!-- REPLACE: 一两句话介绍这场 -->
+          <p class="game-note">A complete two-way game — locked up their top scorer and ran the offense all night.</p>
+          <a class="btn btn-primary" href="https://youtu.be/GAME3_ID" target="_blank" rel="noopener">
+            <span class="yt-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#FF0000"
+                  d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z" />
+                <path fill="#fff" d="M9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
+              </svg>
+            </span>
+            Watch full game</a>
         </div>
       </div>
-      <!--
-        想让教练在页面上直接播放（内嵌），把上面的 <div class="card film-cta">…</div> 换成下面这段：
-        <div style="position:relative;width:100%;padding-top:56.25%;border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);">
-          <iframe style="position:absolute;inset:0;width:100%;height:100%;border:0"
-            src="https://www.youtube.com/embed/WEgPXgbJdX0" title="Highlight film"
-            loading="lazy" allowfullscreen></iframe>
-        </div>
-      -->
     </div>
   </section>
 
