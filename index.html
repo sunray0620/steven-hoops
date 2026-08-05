@@ -86,6 +86,15 @@
     section {
       padding: 56px 0;
       border-top: 1px solid var(--border);
+      /* 吸顶导航高度补偿，点标签跳转时标题不被遮住 */
+      scroll-margin-top: 72px;
+    }
+
+    @media (max-width: 720px) {
+      section {
+        /* 手机端导航含品牌行 + 两行标签，留更多空间 */
+        scroll-margin-top: 132px;
+      }
     }
 
     .eyebrow {
@@ -167,31 +176,41 @@
     }
 
     @media (max-width: 720px) {
+      /* 手机端不用汉堡；标签自动换行，7 个一次全看到、不用滑 */
       .menu-btn {
-        display: block;
+        display: none;
+      }
+
+      /* 品牌名独占第一行，标签栏换到第二行 */
+      .nav-inner {
+        flex-wrap: wrap;
+        height: auto;
+        padding-top: 10px;
+        padding-bottom: 8px;
       }
 
       .nav-links {
-        position: absolute;
-        top: 60px;
-        left: 0;
-        right: 0;
-        flex-direction: column;
-        gap: 0;
-        background: var(--surface);
-        border-bottom: 1px solid var(--border);
-        max-height: 0;
-        overflow: hidden;
-        transition: max-height .25s ease;
-      }
-
-      .nav-links.open {
-        max-height: 420px;
+        order: 2;
+        flex-basis: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 8px;
       }
 
       .nav-links a {
-        padding: 14px 20px;
-        border-top: 1px solid var(--border);
+        flex: none;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        padding: 7px 15px;
+        font-size: .86rem;
+        white-space: nowrap;
+      }
+
+      .nav-links a:active {
+        border-color: var(--accent);
+        color: var(--accent);
       }
     }
 
