@@ -874,11 +874,11 @@
       <div class="brand">STEVEN<span>SUN</span></div>
       <button class="menu-btn" aria-label="Menu" aria-expanded="false" id="menuBtn">☰</button>
       <nav class="nav-links" id="navLinks">
-        <a href="#academics">Academics</a>
+        <a href="#film">Film</a>
+        <a href="#awards">Awards</a>
         <a href="#stats">Stats</a>
         <a href="#experience">Experience</a>
-        <a href="#awards">Awards</a>
-        <a href="#film">Film</a>
+        <a href="#academics">Academics</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -948,53 +948,83 @@
     </div>
   </section>
 
-  <!-- ============ ACADEMICS ============ -->
-  <section id="academics">
+  <!-- ============ FILM ============ -->
+  <section id="film">
     <div class="wrap">
-      <p class="eyebrow">In the classroom</p>
-      <h2>Academics</h2>
-      <p class="lead" style="margin:-8px 0 20px">Elite in the classroom, not just on the court.</p>
-      <div class="grid cols-4 stat-hi">
-        <div class="card stat">
-          <div class="num">4.0</div>
-          <div class="label">GPA (Unweighted)</div>
+      <p class="eyebrow">Film</p>
+      <h2>Watch me play</h2>
+
+      <!-- 主打：4 分钟集锦（最突出，教练从这里开始看） -->
+      <div class="film-feature">
+        <div>
+          <span class="film-tag">★ Start here · 4-min highlight</span>
+          <h3>Highlight mixtape</h3>
+          <p>A quick look at scoring, shooting, and playmaking — the best place to start.</p>
         </div>
-        <div class="card stat">
-          <div class="num">1,510</div>
-          <div class="label">SAT</div>
-        </div>
-        <div class="card stat">
-          <div class="num">10</div>
-          <div class="label">AP Classes (by Junior)</div>
-        </div>
-        <div class="card stat">
-          <div class="num">Calc BC</div>
-          <div class="label">Most rigorous math</div>
-        </div>
+        <a class="btn btn-primary btn-lg" href="https://youtu.be/WEgPXgbJdX0" target="_blank" rel="noopener">
+          <span class="yt-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#FF0000"
+                d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z" />
+              <path fill="#fff" d="M9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
+            </svg>
+          </span>
+          Watch 4-min highlight</a>
       </div>
 
-      <h3>AP exam scores</h3>
-      <p class="ap-sub">Completed — perfect 5 on all</p>
-      <div class="ap-grid">
-        <div class="ap-item"><span class="c">AP Precalculus</span><span class="s">5</span></div>
-        <div class="ap-item"><span class="c">AP Calculus AB</span><span class="s">5</span></div>
-        <div class="ap-item"><span class="c">AP Physics 1</span><span class="s">5</span></div>
-        <div class="ap-item"><span class="c">AP Physics 2</span><span class="s">5</span></div>
-        <div class="ap-item"><span class="c">AP World History</span><span class="s">5</span></div>
+      <!-- 深入：整场比赛（每场一张卡，跳转 YouTube） -->
+      <h3 class="games-title" id="full-games">Full games</h3>
+      <p class="lead">Complete, unedited games for a deeper look — decision-making, defense, and motor from start to
+        finish.</p>
+      <div class="games-grid">
+        <!-- 一场 = 一张卡。加场次直接复制整个 <div class="card game-card">…</div> 改内容即可。 -->
+        <div class="card game-card">
+          <div class="kicker">Nike EYBL · Jul 8, 2026 · Las Vegas</div>
+          <h3>Seattle Rotary vs Team WhyNot</h3>
+          <p class="tagline">23 PTS | 3FG : 5 | 2FG : 2 | FT : 4</p>
+          <a class="btn btn-primary" href="https://youtu.be/tZMC0E05ObM" target="_blank" rel="noopener">
+            <span class="yt-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#FF0000"
+                  d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z" />
+                <path fill="#fff" d="M9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
+              </svg>
+            </span>
+            Watch full game</a>
+        </div>
+        <div class="card game-card">
+          <div class="kicker">Nike EYBL · Jul 9, 2026 · Las Vegas</div>
+          <h3>Seattle Rotary vs JL3</h3>
+          <p class="tagline">18 PTS | 3FG : 4 | 2FG : 2 | FT : 2</p>
+          <a class="btn btn-primary" href="https://youtu.be/WXiPIOpI0tk" target="_blank" rel="noopener">
+            <span class="yt-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#FF0000"
+                  d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z" />
+                <path fill="#fff" d="M9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
+              </svg>
+            </span>
+            Watch full game</a>
+        </div>
       </div>
-      <p class="ap-sub">In progress — junior year (2026-27)</p>
-      <!-- REPLACE: 修完后把 — 换成分数，并可把 pending 去掉 -->
-      <div class="ap-grid">
-        <div class="ap-item pending"><span class="c">AP Calculus BC</span><span class="s">—</span></div>
-        <div class="ap-item pending"><span class="c">AP Physics C</span><span class="s">—</span></div>
-        <div class="ap-item pending"><span class="c">AP Macroeconomics</span><span class="s">—</span></div>
-        <div class="ap-item pending"><span class="c">AP English Language</span><span class="s">—</span></div>
-        <div class="ap-item pending"><span class="c">AP U.S. History</span><span class="s">—</span></div>
-      </div>
-      <div class="note-bar">
-        <span><b>College Board National Recognition Program</b> — School Recognition Award recipient</span>
-        <span><b>Intended major:</b> STEM</span>
-      </div>
+    </div>
+  </section>
+
+  <!-- ============ AWARDS ============ -->
+  <section id="awards">
+    <div class="wrap">
+      <p class="eyebrow">Recognition</p>
+      <h2>Achievements &amp; awards</h2>
+      <ul class="list">
+        <li>
+          <div><strong>Metro League Second Team (2025-26)</strong> — earned as a sophomore in the Greater Seattle
+            area's premier high school league.</div>
+        </li>
+        <li>
+          <div><strong>Seattle Rotary — Nike EYBL (2025)</strong> — recognized as the team's most effective player
+            across two sessions on the nation's top AAU circuit.</div>
+        </li>
+      </ul>
     </div>
   </section>
 
@@ -1115,87 +1145,57 @@
     </div>
   </section>
 
-  <!-- ============ AWARDS ============ -->
-  <section id="awards">
+  <!-- ============ ACADEMICS ============ -->
+  <section id="academics">
     <div class="wrap">
-      <p class="eyebrow">Recognition</p>
-      <h2>Achievements &amp; awards</h2>
-      <ul class="list">
-        <li>
-          <div><strong>Metro League Second Team (2025-26)</strong> — earned as a sophomore in the Greater Seattle
-            area's premier high school league.</div>
-        </li>
-        <li>
-          <div><strong>Seattle Rotary — Nike EYBL (2025)</strong> — recognized as the team's most effective player
-            across two sessions on the nation's top AAU circuit.</div>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ============ FILM ============ -->
-  <section id="film">
-    <div class="wrap">
-      <p class="eyebrow">Film</p>
-      <h2>Watch me play</h2>
-
-      <!-- 主打：4 分钟集锦（最突出，教练从这里开始看） -->
-      <div class="film-feature">
-        <div>
-          <span class="film-tag">★ Start here · 4-min highlight</span>
-          <h3>Highlight mixtape</h3>
-          <p>A quick look at scoring, shooting, and playmaking — the best place to start.</p>
+      <p class="eyebrow">In the classroom</p>
+      <h2>Academics</h2>
+      <p class="lead" style="margin:-8px 0 20px">Elite in the classroom, not just on the court.</p>
+      <div class="grid cols-4 stat-hi">
+        <div class="card stat">
+          <div class="num">4.0</div>
+          <div class="label">GPA (Unweighted)</div>
         </div>
-        <a class="btn btn-primary btn-lg" href="https://youtu.be/WEgPXgbJdX0" target="_blank" rel="noopener">
-          <span class="yt-badge">
-            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-              <path fill="#FF0000"
-                d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z" />
-              <path fill="#fff" d="M9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
-            </svg>
-          </span>
-          Watch 4-min highlight</a>
+        <div class="card stat">
+          <div class="num">1,510</div>
+          <div class="label">SAT</div>
+        </div>
+        <div class="card stat">
+          <div class="num">10</div>
+          <div class="label">AP Classes (by Junior)</div>
+        </div>
+        <div class="card stat">
+          <div class="num">Calc BC</div>
+          <div class="label">Most rigorous math</div>
+        </div>
       </div>
 
-      <!-- 深入：整场比赛（每场一张卡，跳转 YouTube） -->
-      <h3 class="games-title" id="full-games">Full games</h3>
-      <p class="lead">Complete, unedited games for a deeper look — decision-making, defense, and motor from start to
-        finish.</p>
-      <div class="games-grid">
-        <!-- 一场 = 一张卡。加场次直接复制整个 <div class="card game-card">…</div> 改内容即可。 -->
-        <div class="card game-card">
-          <div class="kicker">Nike EYBL · Jul 8, 2026 · Las Vegas</div>
-          <h3>Seattle Rotary vs Team WhyNot</h3>
-          <p class="tagline">23 PTS | 3FG : 5 | 2FG : 2 | FT : 4</p>
-          <a class="btn btn-primary" href="https://youtu.be/tZMC0E05ObM" target="_blank" rel="noopener">
-            <span class="yt-badge">
-              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-                <path fill="#FF0000"
-                  d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z" />
-                <path fill="#fff" d="M9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
-              </svg>
-            </span>
-            Watch full game</a>
-        </div>
-        <div class="card game-card">
-          <div class="kicker">Nike EYBL · Jul 9, 2026 · Las Vegas</div>
-          <h3>Seattle Rotary vs JL3</h3>
-          <p class="tagline">18 PTS | 3FG : 4 | 2FG : 2 | FT : 2</p>
-          <a class="btn btn-primary" href="https://youtu.be/WXiPIOpI0tk" target="_blank" rel="noopener">
-            <span class="yt-badge">
-              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-                <path fill="#FF0000"
-                  d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z" />
-                <path fill="#fff" d="M9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
-              </svg>
-            </span>
-            Watch full game</a>
-        </div>
+      <h3>AP exam scores</h3>
+      <p class="ap-sub">Completed — perfect 5 on all</p>
+      <div class="ap-grid">
+        <div class="ap-item"><span class="c">AP Precalculus</span><span class="s">5</span></div>
+        <div class="ap-item"><span class="c">AP Calculus AB</span><span class="s">5</span></div>
+        <div class="ap-item"><span class="c">AP Physics 1</span><span class="s">5</span></div>
+        <div class="ap-item"><span class="c">AP Physics 2</span><span class="s">5</span></div>
+        <div class="ap-item"><span class="c">AP World History</span><span class="s">5</span></div>
+      </div>
+      <p class="ap-sub">In progress — junior year (2026-27)</p>
+      <!-- REPLACE: 修完后把 — 换成分数，并可把 pending 去掉 -->
+      <div class="ap-grid">
+        <div class="ap-item pending"><span class="c">AP Calculus BC</span><span class="s">—</span></div>
+        <div class="ap-item pending"><span class="c">AP Physics C</span><span class="s">—</span></div>
+        <div class="ap-item pending"><span class="c">AP Macroeconomics</span><span class="s">—</span></div>
+        <div class="ap-item pending"><span class="c">AP English Language</span><span class="s">—</span></div>
+        <div class="ap-item pending"><span class="c">AP U.S. History</span><span class="s">—</span></div>
+      </div>
+      <div class="note-bar">
+        <span><b>College Board National Recognition Program</b> — School Recognition Award recipient</span>
+        <span><b>Intended major:</b> STEM</span>
       </div>
     </div>
   </section>
 
-  <!-- ============ ABOUT ============ -->
+    <!-- ============ ABOUT ============ -->
   <section id="about">
     <div class="wrap">
       <p class="eyebrow">About</p>
