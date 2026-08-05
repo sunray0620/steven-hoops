@@ -821,6 +821,50 @@
       font-weight: 800;
     }
 
+    /* ---------- Awards media (排行榜截图) ---------- */
+    .awards-media {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: 1fr;
+      margin-top: 22px;
+    }
+
+    @media (min-width: 720px) {
+      .awards-media {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .award-fig {
+      margin: 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: border-color .2s;
+    }
+
+    .award-fig:hover {
+      border-color: var(--accent);
+    }
+
+    .award-fig img {
+      width: 100%;
+      height: auto;
+    }
+
+    .award-fig figcaption {
+      padding: 14px 16px;
+      color: var(--muted);
+      font-size: .9rem;
+      line-height: 1.5;
+      border-top: 1px solid var(--border);
+    }
+
+    .award-fig figcaption b {
+      color: var(--text);
+    }
+
     /* ---------- Contact ---------- */
     .contact-grid {
       display: grid;
@@ -1039,11 +1083,26 @@
           <div><strong>Metro League Second Team (2025-26)</strong> — earned as a sophomore in the Greater Seattle
             area's premier high school league.</div>
         </li>
-        <li>
-          <div><strong>Seattle Rotary — Nike EYBL (2025)</strong> — recognized as the team's most effective player
-            across two sessions on the nation's top AAU circuit.</div>
-        </li>
       </ul>
+
+      <!-- REPLACE: 排行榜截图。加/换一张 = 复制一个 <figure class="award-fig">…</figure> -->
+      <div class="awards-media">
+        <figure class="award-fig">
+          <img src="award_1.jpeg" alt="Nike EYBL Top 10 3PT Shooter Percentages — Steven Sun ranked No. 1 at 55.0%" />
+          <figcaption><b>No. 1 in the Nike EYBL</b> — Top 3PT shooter, Final EYBL 16U season (55.0%, min. 15 attempts).
+          </figcaption>
+        </figure>
+        <figure class="award-fig">
+          <img src="award_2.jpeg" alt="Sportradar EYBL Shooters — Steven Sun ranked 3rd in 3P% across all age groups" />
+          <figcaption><b>Top-3 EYBL shooter</b> — 3P% across all age groups (75+ attempts), 2025 season (Sportradar).
+          </figcaption>
+        </figure>
+        <figure class="award-fig">
+          <img src="award_3.jpeg" alt="Sportradar Most Efficient Nike E15 Scorers — Steven Sun ranked 3rd at 1.27 points per possession" />
+          <figcaption><b>Top-3 most efficient E15 scorer</b> — 1.27 pts/possession among 58 EYBL 15U players, 2025
+            (Sportradar).</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
