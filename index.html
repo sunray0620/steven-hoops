@@ -612,6 +612,20 @@
       font-size: clamp(2rem, 8vw, 3rem);
     }
 
+    /* 单张数据卡高亮（招牌数据，如 55% 全联盟第 1）；只上色不改字号，保持等高 */
+    .card.stat-accent {
+      border-color: var(--accent);
+      background: linear-gradient(160deg, rgba(255, 106, 43, .16), var(--surface));
+    }
+
+    .card.stat-accent:hover {
+      background: linear-gradient(160deg, rgba(255, 106, 43, .24), var(--surface-2));
+    }
+
+    .card.stat-accent .num {
+      color: var(--accent);
+    }
+
     /* ---------- Film ---------- */
     .film-cta {
       text-align: center;
@@ -779,26 +793,24 @@
         background: var(--surface);
         border: 1px solid var(--border);
         border-radius: var(--radius);
-        padding: 6px 4px;
-        margin-bottom: 12px;
+        padding: 3px 6px;
+        margin-bottom: 10px;
       }
 
       tbody td {
         display: flex;
-        justify-content: space-between;
-        gap: 16px;
-        padding: 8px 14px;
+        justify-content: flex-start;
+        gap: 12px;
+        padding: 5px 14px;
+        line-height: 1.4;
         white-space: normal;
-        text-align: right;
-      }
-
-      tbody td:first-child {
-        white-space: normal;
+        text-align: left;
       }
 
       tbody td::before {
         content: attr(data-label);
         flex: none;
+        min-width: 92px;
         text-align: left;
         color: var(--muted);
         font-weight: 700;
@@ -1121,7 +1133,7 @@
       <p class="eyebrow">On the court</p>
       <h2>Stats &amp; Teams</h2>
       <div class="grid cols-4">
-        <div class="card stat">
+        <div class="card stat stat-accent">
           <div class="num">55.0<span class="u">%</span></div>
           <div class="label">3P% · No. 1 in EYBL 16U</div>
         </div>
