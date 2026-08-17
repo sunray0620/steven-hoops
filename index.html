@@ -497,14 +497,17 @@
       color: var(--text);
     }
 
-    .btn-outline {
-      background: transparent;
+    /* 次级动作：淡橙底，有存在感但不跟 btn-primary 的实心橙抢 */
+    .btn-soft {
+      background: rgba(255, 106, 43, .14);
       color: var(--accent);
-      border-color: var(--accent);
+      border-color: rgba(255, 106, 43, .35);
     }
 
-    .btn-outline:hover {
-      background: rgba(255, 106, 43, .12);
+    /* hover 上限 .20：再深橙字对比度就跌破 4.5:1 了 */
+    .btn-soft:hover {
+      background: rgba(255, 106, 43, .2);
+      border-color: var(--accent);
     }
 
     .hero-photo {
@@ -1055,7 +1058,7 @@
             <h3>Seattle Rotary vs Team WhyNot</h3>
             <p>23 PTS | 3FG : 5 | 2FG : 2 | FT : 4</p>
           </div>
-          <a class="btn btn-outline" href="https://youtu.be/tZMC0E05ObM" target="_blank" rel="noopener">
+          <a class="btn btn-soft" href="https://youtu.be/tZMC0E05ObM" target="_blank" rel="noopener">
             <span class="yt-badge">
               <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
                 <path fill="#FF0000"
@@ -1071,7 +1074,7 @@
             <h3>Seattle Rotary vs JL3</h3>
             <p>18 PTS | 3FG : 4 | 2FG : 2 | FT : 2</p>
           </div>
-          <a class="btn btn-outline" href="https://youtu.be/WXiPIOpI0tk" target="_blank" rel="noopener">
+          <a class="btn btn-soft" href="https://youtu.be/WXiPIOpI0tk" target="_blank" rel="noopener">
             <span class="yt-badge">
               <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
                 <path fill="#FF0000"
@@ -1087,7 +1090,7 @@
             <h3>Seattle Rotary vs Team Herro</h3>
             <p>17 PTS | 3FG : 5 | 2FG : 1 | FT : 0</p>
           </div>
-          <a class="btn btn-outline" href="https://youtu.be/ZCjWu8p_TSM" target="_blank" rel="noopener">
+          <a class="btn btn-soft" href="https://youtu.be/ZCjWu8p_TSM" target="_blank" rel="noopener">
             <span class="yt-badge">
               <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
                 <path fill="#FF0000"
