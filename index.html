@@ -164,23 +164,8 @@
       color: var(--text);
     }
 
-    .menu-btn {
-      display: none;
-      background: none;
-      border: 1px solid var(--border);
-      color: var(--text);
-      border-radius: 10px;
-      padding: 8px 12px;
-      font-size: 1rem;
-      cursor: pointer;
-    }
-
     @media (max-width: 720px) {
-      /* 手机端不用汉堡；标签自动换行，7 个一次全看到、不用滑 */
-      .menu-btn {
-        display: none;
-      }
-
+      /* 手机端不用汉堡菜单；标签自动换行，一屏全看到、不用滑 */
       /* 品牌名独占第一行，标签栏换到第二行 */
       .nav-inner {
         flex-wrap: wrap;
@@ -959,8 +944,7 @@
   <header class="nav">
     <div class="wrap nav-inner">
       <div class="brand">STEVEN<span>SUN</span></div>
-      <button class="menu-btn" aria-label="Menu" aria-expanded="false" id="menuBtn">☰</button>
-      <nav class="nav-links" id="navLinks">
+      <nav class="nav-links">
         <a href="#film">🎬 Film</a>
         <a href="#awards">🏆 Awards</a>
         <a href="#stats">🏀 Hoops</a>
@@ -1337,25 +1321,6 @@
   <footer>
     <div class="wrap">© 2026 Steven Sun · Basketball Recruiting Profile</div>
   </footer>
-
-  <script>
-    // 移动端菜单开合（唯一的脚本；禁用 JS 也不影响阅读）
-    (function () {
-      var btn = document.getElementById('menuBtn');
-      var links = document.getElementById('navLinks');
-      if (!btn || !links) return;
-      btn.addEventListener('click', function () {
-        var open = links.classList.toggle('open');
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      });
-      links.querySelectorAll('a').forEach(function (a) {
-        a.addEventListener('click', function () {
-          links.classList.remove('open');
-          btn.setAttribute('aria-expanded', 'false');
-        });
-      });
-    })();
-  </script>
 </body>
 
 </html>
