@@ -613,18 +613,20 @@
     }
 
     /* ---------- Film ---------- */
-    .film-cta {
-      text-align: center;
-      padding: 44px 20px;
-    }
-
-    /* 集锦卡：三支集锦合并在一张强调色卡里，一支 = 一行，区别于下面的全场卡片 */
+    /* 集锦和全场共用这套行式卡：一支/一场 = 一行（.reel）。
+       .reels 带强调色（集锦，教练先看）；.reels.plain 中性底（全场，不抢眼） */
     .reels {
       background: linear-gradient(135deg, rgba(255, 106, 43, .12), var(--surface));
       border: 1px solid var(--accent);
       border-radius: var(--radius);
       padding: 0 26px;
       margin-bottom: 40px;
+    }
+
+    .reels.plain {
+      background: var(--surface);
+      border-color: var(--border);
+      margin-bottom: 0;
     }
 
     .reel {
@@ -655,6 +657,13 @@
       font-size: 1.2rem;
     }
 
+    /* 说明行：集锦没有，全场放当场数据 */
+    .reel p {
+      margin: 5px 0 0;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
     .reel .btn {
       flex: none;
     }
@@ -667,53 +676,9 @@
       }
     }
 
-    /* 全场比赛卡片网格：自动铺排，加/减场次都自适应 */
     .games-title {
       margin: 0 0 6px;
       scroll-margin-top: 76px;
-    }
-
-    .games-grid {
-      display: grid;
-      gap: 14px;
-      grid-template-columns: 1fr;
-      margin-top: 16px;
-    }
-
-    @media (min-width: 620px) {
-      .games-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    .game-card {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .game-card .kicker {
-      font-size: .74rem;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      font-weight: 700;
-    }
-
-    .game-card h3 {
-      margin: 6px 0 6px;
-      font-size: 1.1rem;
-    }
-
-    .game-card .tagline {
-      color: var(--muted);
-      font-size: .9rem;
-      margin: 0 0 10px;
-    }
-
-    /* 按钮固定在卡片底部，卡片等高更整齐 */
-    .game-card .btn {
-      margin-top: auto;
-      align-self: flex-start;
     }
 
     /* ---------- Table ---------- */
@@ -1082,16 +1047,17 @@
         </div>
       </div>
 
-      <!-- 深入：整场比赛（每场一张卡，跳转 YouTube） -->
+      <!-- 深入：整场比赛。一场 = 一个 .reel，加场次复制整个 <div class="reel">…</div> 改内容即可 -->
       <h3 class="games-title" id="full-games">Full games</h3>
       <p class="lead">Complete, unedited games for a deeper look — decision-making, defense, and motor from start to
         finish.</p>
-      <div class="games-grid">
-        <!-- 一场 = 一张卡。加场次直接复制整个 <div class="card game-card">…</div> 改内容即可。 -->
-        <div class="card game-card">
-          <div class="kicker">Nike EYBL · Jul 8, 2026 · Las Vegas</div>
-          <h3>Seattle Rotary vs Team WhyNot</h3>
-          <p class="tagline">23 PTS | 3FG : 5 | 2FG : 2 | FT : 4</p>
+      <div class="reels plain">
+        <div class="reel">
+          <div>
+            <span class="film-tag">Nike EYBL · Jul 8, 2026 · Las Vegas</span>
+            <h3>Seattle Rotary vs Team WhyNot</h3>
+            <p>23 PTS | 3FG : 5 | 2FG : 2 | FT : 4</p>
+          </div>
           <a class="btn btn-primary" href="https://youtu.be/tZMC0E05ObM" target="_blank" rel="noopener">
             <span class="yt-badge">
               <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
@@ -1102,11 +1068,29 @@
             </span>
             Watch full game</a>
         </div>
-        <div class="card game-card">
-          <div class="kicker">Nike EYBL · Jul 9, 2026 · Las Vegas</div>
-          <h3>Seattle Rotary vs JL3</h3>
-          <p class="tagline">18 PTS | 3FG : 4 | 2FG : 2 | FT : 2</p>
+        <div class="reel">
+          <div>
+            <span class="film-tag">Nike EYBL · Jul 9, 2026 · Las Vegas</span>
+            <h3>Seattle Rotary vs JL3</h3>
+            <p>18 PTS | 3FG : 4 | 2FG : 2 | FT : 2</p>
+          </div>
           <a class="btn btn-primary" href="https://youtu.be/WXiPIOpI0tk" target="_blank" rel="noopener">
+            <span class="yt-badge">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#FF0000"
+                  d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z" />
+                <path fill="#fff" d="M9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
+              </svg>
+            </span>
+            Watch full game</a>
+        </div>
+        <div class="reel">
+          <div>
+            <span class="film-tag">Nike EYBL · Jul 11, 2026 · Las Vegas</span>
+            <h3>Seattle Rotary vs Team Herro</h3>
+            <p>17 PTS | 3FG : 5 | 2FG : 1 | FT : 0</p>
+          </div>
+          <a class="btn btn-primary" href="https://youtu.be/ZCjWu8p_TSM" target="_blank" rel="noopener">
             <span class="yt-badge">
               <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
                 <path fill="#FF0000"
