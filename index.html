@@ -601,6 +601,35 @@
       font-size: clamp(2rem, 8vw, 3rem);
     }
 
+    .sat-breakdown {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 4px 8px;
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: .875rem;
+      line-height: 1.35;
+    }
+
+    .sat-breakdown dd {
+      margin: 0;
+      color: var(--text);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    @media (max-width: 359px) {
+      .stat-hi .card {
+        padding: 14px 10px;
+      }
+
+      .stat-hi .label {
+        font-size: .75rem;
+        letter-spacing: .03em;
+      }
+    }
+
     /* 单张数据卡高亮（招牌数据，如 55% 全联盟第 1）；只上色不改字号，保持等高 */
     .card.stat-accent {
       border-color: var(--accent);
@@ -956,7 +985,7 @@
         </div>
         <div class="meta-row">
           <span class="chip"><b>GPA</b> 4.0</span>
-          <span class="chip"><b>SAT</b> 1,510</span>
+          <span class="chip"><b>SAT</b> 1,540</span>
         </div>
         <div class="cta-row">
           <!-- 站内跳到 Film 区，让教练自己挑片子（6 支），不直接踹去 YouTube -->
@@ -1245,8 +1274,14 @@
           <div class="label">GPA (Unweighted)</div>
         </div>
         <div class="card stat">
-          <div class="num">1,510</div>
+          <div class="num">1,540</div>
           <div class="label">SAT</div>
+          <dl class="sat-breakdown">
+            <dt>Math</dt>
+            <dd>790</dd>
+            <dt>Reading and Writing</dt>
+            <dd>750</dd>
+          </dl>
         </div>
         <div class="card stat">
           <div class="num">10</div>
